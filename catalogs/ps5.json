@@ -7644,7 +7644,7 @@
     },
     {
       "titleId": "PPSA99180",
-      "title": "Port World",
+      "title": "Mario Kart World - Port World",
       "category": "game",
       "downloadLinks": [
         {
@@ -7652,7 +7652,8 @@
           "url": "https://vault20.link-vault.org/c/8fbATSr4#FileKeeper"
         }
       ],
-      "releaseDate": "2026-12-10"
+      "releaseDate": "2026-12-10",
+      "coverUrl": "https://mr-rootkits.github.io/Arise-Catalogue/artwork/PPSA99180.jpg"
     }
   ]
 }
