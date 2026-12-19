@@ -7654,6 +7654,23 @@
       ],
       "releaseDate": "2026-12-10",
       "coverUrl": "https://mr-rootkits.github.io/Arise-Catalogue/artwork/PPSA99180.jpg"
+    },
+    {
+      "titleId": "PPSA34579",
+      "title": "Phantom Blade Zero",
+      "category": "game",
+      "platform": "ps5",
+      "developer": "S-GAME",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "coverUrl": "https://mr-rootkits.github.io/Arise-Catalogue/artwork/PPSA34579.jpg",
+      "summary": "A dark wuxia action RPG from S-GAME, powered by Unreal Engine 5.",
+      "about": [
+        "S-GAME presents Phantom Blade Zero, a fusion of classic Wuxia storytelling and exhilarating action powered by Unreal Engine 5.",
+        "You play as Soul, a warrior with only sixty-six days left to live. Fend off assassins, unravel world-ending conspiracies, and defend your values with your life."
+      ]
     }
   ]
 }
